@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🐧PINGUINSTORE</title>
+</head>
+
+<body style="background-color: azure;">
+
+<div style="background: red; padding: 10px; display: flex; align-items: center; justify-content: space-between;">
+
+  <h1 style="margin: 0;">
+    🐧PINGUIN <br>
+    STORE
+  </h1>
+
+  <input type="text" id="cari" placeholder="cari peroduk..." size="150">
+  <button onclick="cariproduk()">cari</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200"
+width="100%" height="300">
+
+<br><br><br><br>
+
+<div style="text-align: center;">
+  <button style="background: wheat;">ELEKTRONIK</button>
+  <button style="background: wheat;">FASHION</button>
+  <button style="background: wheat;">MAKANAN</button>
+  <button style="background: wheat;">OLAHRAGA</button>
+</div>
+
+<br><br>
+
+<center>
+  <h2>🔥 Produk Yang Disarankan</h2>
+</center>
+
+<br><br>
+
+<div style="display: flex; flex-wrap: wrap; gap: 15px;">
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" width="180" height="180">
+sepatu nike <br>
+Rp299.000
+<br>
+<button onclick="beli('sepatu nike',299000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200" width="180" height="180">
+smartphone <br>
+Rp2.499.000
+<br>
+<button onclick="beli('smartphone',2499000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200" width="180" height="180">
+Steak <br>
+Rp78.000
+<br>
+<button onclick="beli('steak',78000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200" width="180" height="180">
+jam tangan <br>
+Rp159.000
+<br>
+<button onclick="beli('jam tangan',159000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=200" width="180" height="180">
+kameja pria <br>
+Rp79.000
+<br>
+<button onclick="beli('kameja pria',79000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=200" width="180" height="180">
+daster wanita <br>
+Rp45.000
+<br>
+<button onclick="beli('daster wanita',45000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=200" width="180" height="180">
+dambel <br>
+Rp229.000
+<br>
+<button onclick="beli('dambel',229000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=200" width="180" height="180">
+Sepatu Sneakers Hitam <br>
+Rp279.000
+<br>
+<button onclick="beli('Sneakers Hitam',279000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=200" width="180" height="180">
+Sepatu Sport <br>
+Rp315.000
+<br>
+<button onclick="beli('Sepatu Sport',315000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200" width="180" height="180">
+Kaos Putih <br>
+Rp79.000
+<br>
+<button onclick="beli('Kaos Putih',79000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200" width="180" height="180">
+Hoodie <br>
+Rp185.000
+<br>
+<button onclick="beli('Hoodie',185000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=200" width="180" height="180">
+Celana Jins Biru <br>
+Rp220.000
+<br>
+<button onclick="beli('Celana Jins biru',220000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=200" width="180" height="180">
+kaos polos <br>
+Rp135.000
+<br>
+<button onclick="beli('kaos polos',135000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=200" width="180" height="180">
+Kemeja Flanel <br>
+Rp149.000
+<br>
+<button onclick="beli('Kemeja Flanel',149000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" width="180" height="180">
+Burger Keju <br>
+Rp35.000
+<br>
+<button onclick="beli('Burger Keju',35000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=200" width="180" height="180">
+Ayam Goreng <br>
+Rp28.000
+<br>
+<button onclick="beli('Ayam Goreng',28000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=200" width="180" height="180">
+Es Kopi <br>
+Rp22.000
+<br>
+<button onclick="beli('Es Kopi',22000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+<div class="peroduk" style="background:white;width:180px;text-align:center;">
+<img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=200" width="180" height="180">
+Jus Jeruk <br>
+Rp18.000
+<br>
+<button onclick="beli('Jus Jeruk',18000)" style="background:#108ee9;">
+🛍️BUY
+</button>
+</div>
+
+</div>
+
+<!-- PEMBAYARAN DANA -->
+
+<div id="pembayaran" style="
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:25px;
+width:300px;
+text-align:center;
+box-shadow:0 0 15px gray;
+border-radius:10px;
+z-index:1000;">
+
+<h3>💳 pembayaran</h3>
+
+<p>peroduk</p>
+<h2 id="namaperoduk"></h2>
+
+<p>total</p>
+<h2 id="hargaperoduk"></h2>
+
+<hr>
+
+<h3>🔵DANA</h3>
+
+<p>silahkan teransfer di sini</p>
+<h2>08888888</h2>
+
+<p>NOMOR DANA</p>
+
+<button onclick="sudahBayar()" style="
+background:#108ee9;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:15px;">
+SUDAH BAYAR
+</button>
+
+<button onclick="tutupPembayaran()">
+TUTUP KOLOM PEMBAYARAN
+</button>
+
+</div>
+
+<script>
+
+function cariproduk(){
+  let c=document.getElementById("cari").value.toLowerCase();
+
+  for(let p of document.getElementsByClassName("peroduk"))
+    p.style.display=p.innerText.toLowerCase().includes(c)?"block":"none";
+}
+
+function beli(nama,harga){
+
+  document.getElementById("namaperoduk").innerText=nama;
+
+  document.getElementById("hargaperoduk").innerText=
+  "Rp"+harga.toLocaleString("id-ID");
+
+  document.getElementById("pembayaran").style.display="block";
+}
+
+function tutupPembayaran(){
+  document.getElementById("pembayaran").style.display="none";
+}
+
+function sudahBayar(){
+  alert("jika anda sudah membayar silahkan hubungi nomor wa ini agar pesanan bisa di peroses (089-999-999-999) dan anda bisa memencet tombol TUTUP KOLOM PEMBAYARAN untuk menutup pembayaran");
+}
+
+</script>
+
+</body>
+</html>
